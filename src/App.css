@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Amarna:ital,wght@0,100..700;1,100..700&family=Bitter:ital,wght@0,100..900;1,100..900&family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+@import "tailwindcss";
+/* GLOBAL FONT */
+html, body {
+  font-family: 'Karla', sans-serif;
+}
